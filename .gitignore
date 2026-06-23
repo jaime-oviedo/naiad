@@ -1,0 +1,39 @@
+# --- Heavy media: lives in S3, never in git ---
+media/
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.prproj
+*.psd
+# Large sim/3D assets (keep small source USD; push textures/caches to S3)
+*.usdz
+*.exr
+*.hdr
+sim/omniverse/**/textures/
+sim/omniverse/**/*.cache
+
+# --- Obsidian: commit shared config, ignore local/workspace state ---
+.obsidian/workspace*
+.obsidian/cache
+.obsidian/.trash/
+.trash/
+
+# --- Node / TypeScript (code/) ---
+node_modules/
+dist/
+build/
+cdk.out/
+*.tsbuildinfo
+.env
+.env.*
+
+# --- Python (models/ notebooks) ---
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# --- OS ---
+.DS_Store
+Thumbs.db
