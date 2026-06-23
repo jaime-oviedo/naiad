@@ -32,7 +32,17 @@ See [[principles]] for the full statements, [[charter]] for scope, and [[objecti
 ## Conventions
 - **Heavy binaries (video, large USD) → S3**, never git (CodeCommit size limits + cost). Keep a manifest/pointer in-repo.
 - **Git workflow (solo):** `main` + short-lived per-chapter branches; **tag each chapter as it ships** (`ch05-greenhouse-build` … `v1.0` at the finale). Tags = episode milestones.
-- **Origin:** CodeCommit (private working origin) → **mirror to public GitHub** for the Chapter 15 open-source release.
+- **Origin:** GitHub — [`jaime-oviedo/naiad`](https://github.com/jaime-oviedo/naiad), public from day one (CodeCommit skipped for clean separation from work accounts).
+
+## Obsidian setup
+Open this folder as an Obsidian vault. Community plugins used (declared in `.obsidian/community-plugins.json`; the plugin **code** is gitignored — install via *Settings → Community plugins → Browse*):
+- **Dataview** — powers the `dashboards/`
+- **Templater** — chapter / ADR templates
+- **obsidian-git** — frictionless vault commits
+- **Kanban** — markdown-backed PM board
+- **Excalidraw** — architecture / twin diagrams
+
+Then add `code`, `sim`, `hardware`, `media` under *Settings → Files & Links → Excluded files* to keep the vault docs-focused.
 
 ## Status
 See [[status-board]] for live progress (Dataview). Today the project is in **winter-2026 desk season** — design & sim chapters.

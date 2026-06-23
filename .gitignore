@@ -17,6 +17,8 @@ sim/omniverse/**/*.cache
 .obsidian/workspace*
 .obsidian/cache
 .obsidian/.trash/
+# Third-party plugin code — keep community-plugins.json (the list) tracked, ignore the binaries
+.obsidian/plugins/
 .trash/
 
 # --- Node / TypeScript (code/) ---
